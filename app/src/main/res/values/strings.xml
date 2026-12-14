@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">极客探针</string>
+    <string name="app_tagline">全维度硬件参数与系统直达中枢</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_dashboard">总览</string>
+    <string name="nav_hardware">硬件</string>
+    <string name="nav_system">系统</string>
+    <string name="nav_sensors">传感</string>
+    <string name="nav_shortcuts">跳转</string>
+
+    <!-- Top Actions -->
+    <string name="action_search">全局检索参数或入口</string>
+    <string name="action_export_report">导出全机体检报告</string>
+    <string name="action_refresh">实时刷新</string>
+    <string name="action_toggle_theme">切换深浅主题</string>
+    <string name="action_hardware_lab">硬件自检实验室</string>
+    <string name="action_back">返回</string>
+    <string name="action_copy">复制</string>
+    <string name="action_copied">已复制到剪贴板</string>
+    <string name="action_clear">清空</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_live_badge">LIVE TELEMETRY</string>
+    <string name="dashboard_ram_title">实时内存</string>
+    <string name="dashboard_storage_title">存储空间</string>
+    <string name="dashboard_battery_title">电池状态</string>
+    <string name="dashboard_cpu_title">处理器核心频率</string>
+    <string name="dashboard_quick_jumps">高频系统直达</string>
+    <string name="dashboard_hardware_highlights">核心规格速览</string>
+    <string name="dashboard_waveform_title">RAM / CPU 实时波形监测</string>
+
+    <!-- Hardware Categories -->
+    <string name="hw_cat_soc">SoC / CPU</string>
+    <string name="hw_cat_gpu">GPU 图形</string>
+    <string name="hw_cat_memory">内存存储</string>
+    <string name="hw_cat_display">屏幕显示</string>
+    <string name="hw_cat_battery">电池温控</string>
+    <string name="hw_cat_camera">相机光学</string>
+    <string name="hw_cat_audio">音频解码</string>
+
+    <!-- System Categories -->
+    <string name="sys_cat_os">系统固件</string>
+    <string name="sys_cat_network">网络无线</string>
+    <string name="sys_cat_drm">DRM 安全</string>
+    <string name="sys_cat_features">硬件特性</string>
+
+    <!-- Sensors -->
+    <string name="sensors_header_title">实时传感器实验室</string>
+    <string name="sensors_live_oscilloscope">实时多轴示波器</string>
+    <string name="sensors_tap_hint">点击任意传感器开启实时示波监测</string>
+    <string name="sensors_empty">当前设备未检测到可用传感器</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcuts_header_title">系统万能跳转中枢</string>
+    <string name="shortcuts_launch_failed">当前系统 ROM 未开放或不支持该入口</string>
+    <string name="shortcuts_dialer_hint">已填充工程指令至拨号盘</string>
+    <string name="shortcuts_open_lab_title">内置硬件自检实验室</string>
+    <string name="shortcuts_open_lab_desc">屏幕坏点纯色测试 · 多点触控 · 线性马达震感 · 手电筒</string>
+
+    <!-- Hardware Self-Test Lab -->
+    <string name="lab_title">硬件自检实验室</string>
+    <string name="lab_screen_test">屏幕坏点与色彩检验</string>
+    <string name="lab_touch_test">多点触控与轨迹追踪</string>
+    <string name="lab_haptics_test">线性马达与震动波形</string>
+    <string name="lab_flashlight_test">闪光灯手电筒开关</string>
+    <string name="lab_tap_cycle">点击屏幕切换测试画面 · 长按或按返回键退出</string>
+</resources>
