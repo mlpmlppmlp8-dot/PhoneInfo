@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="docs/screenshots/app_icon.jpg" width="112" height="112" alt="极客探针 App Icon" style="border-radius: 24px;" />
-
 # 极客探针 · GeekProbe
 
 **全维度 Android 手机硬件参数深度探测 · 实时传感器示波器 · 硬件自检实验室 · 50+ 系统工程快捷跳转中枢**
@@ -11,11 +7,7 @@
 ![Design](https://img.shields.io/badge/Design-Obsidian%20Cyber--Telemetry%20M3-00E676?style=for-the-badge)
 ![Permissions](https://img.shields.io/badge/Privacy-Zero%20Dangerous%20Permissions-FFB703?style=for-the-badge)
 
-<br/>
-
-<img src="docs/screenshots/hero_banner.jpg" width="100%" alt="极客探针 Hero Telemetry Banner" />
-
-</div>
+![极客探针 Hero Telemetry Banner](docs/screenshots/hero_banner.jpg)
 
 ---
 
@@ -23,10 +15,10 @@
 
 > 采用 **Obsidian Cyber-Telemetry（黑曜石赛博遥测）** 视觉语言，搭配 **Space Grotesk + JetBrains Mono** 定制字体、实时 Canvas 弧形仪表盘、多通道荧光示波器与双主题一键切换（深邃黑曜石 / 日间精密模式）。
 
-| 实时遥测仪表盘 (Dashboard HUD) | 传感器实时示波实验室 (Sensors Lab) | 50+ 系统万能跳转中枢 (Shortcuts Hub) |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/dashboard_hud.jpg" width="260" alt="Dashboard HUD" /> | <img src="docs/screenshots/sensors_oscilloscope.jpg" width="260" alt="Sensors Oscilloscope" /> | <img src="docs/screenshots/shortcuts_hub.jpg" width="260" alt="Shortcuts Hub" /> |
-| 实时 RAM / 存储 / 电量弧形表盘<br/>CPU 多核频率矩阵 & 实时波形图 | 电子罗盘 / 重力过载 / 光照仪表<br/>三轴 X/Y/Z 实时多通道示波器 | 50+ 系统深层设置与工程码一键直达<br/>内置屏幕坏点 / 触控 / 马达自检实验室 |
+| 应用图标 (Adaptive Icon) | 实时遥测仪表盘 (Dashboard HUD) | 传感器示波实验室 (Sensors Lab) | 50+ 系统跳转中枢 (Shortcuts Hub) |
+| :---: | :---: | :---: | :---: |
+| ![极客探针图标](docs/screenshots/app_icon.jpg) | ![实时遥测仪表盘](docs/screenshots/dashboard_hud.jpg) | ![传感器实时示波实验室](docs/screenshots/sensors_oscilloscope.jpg) | ![系统万能跳转中枢](docs/screenshots/shortcuts_hub.jpg) |
+| 定制自适应桌面图标<br/>深曜石微芯片光棱核心 | 实时 RAM / 存储 / 电量弧形表盘<br/>CPU 多核频率矩阵 & 实时波形图 | 电子罗盘 / 重力过载 / 光照仪表<br/>三轴 X/Y/Z 实时多通道示波器 | 50+ 系统深层设置与工程码一键直达<br/>内置屏幕坏点 / 触控 / 马达自检实验室 |
 
 ---
 
